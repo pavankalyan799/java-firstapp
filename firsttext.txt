@@ -1,1 +1,6 @@
 first git file
+
+git status -->for checking status
+git add . --> for adding file 
+git commit -m "msg" ---> for descriptin
+git push origin "branch name" ---> version like
